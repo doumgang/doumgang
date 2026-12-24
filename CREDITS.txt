@@ -1,0 +1,185 @@
+도움강도단에 쓴 외부 자료와 사용 조건
+
+1. 가구·소품 모델 — Poly Haven (https://polyhaven.com)
+   CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음.
+   대부분은 원본 그대로의 고화질 모델입니다(Tools/make_props_hd.py). 몇 개는 게임에 맞게 면 수와 텍스처 크기를 줄인 것을 씁니다.
+   사용한 모델: ArmChair_01, Camera_01, Chandelier_01, Chandelier_02, Chandelier_03, ClassicConsole_01, ClassicNightstand_01, CoffeeTable_01, Drill_01, GothicBed_01, GothicCabinet_01, GothicCommode_01, GreenChair_01, Ottoman_01, SchoolChair_01, Sofa_01, Ukulele_01, WoodenTable_01, alarm_clock_01, ammo_box, antique_ceramic_vase_01, antique_katana_01, bolt_action_rifle_7_62, book_encyclopedia_set_01, brass_candleholders, brass_goblets, brass_pot_01, brass_vase_01, brass_vase_03, cardboard_box_01, carved_wooden_elephant, ceramic_vase_01, ceramic_vase_02, ceramic_vase_04, chinese_commode, circuit_board, classic_laptop, concrete_cat_statue, cross_pein_hammer, crowbar_01, dartboard, dead_tree_trunk_02, desk_lamp_arm_01, dining_chair_02, electric_stove, fancy_picture_frame_01, fancy_picture_frame_02, flathead_screwdriver, food_apple_01, gallinera_table, hanging_picture_frame_03, horse_statue_01, jug_01, lantern_chandelier_01, mantel_clock_01, marble_bust_01, metal_jerrycan_green, metal_tool_chest, modern_ceiling_lamp_01, modern_wooden_cabinet, old_tyre, ornate_mirror_01, painted_wooden_cabinet, plastic_crate_01, pot_enamel_01, potted_plant_02, potted_plant_04, rock_moss_set_01, rubber_duck_toy, rusted_wheel_rim_02, security_camera_01, spray_paint_bottles_02, street_lamp_01, tea_set_01, throw_pillows_01, treasure_chest, tree_stump_01, utility_box_01, vintage_grandfather_clock_01, vintage_microwave, vintage_pocket_watch, vintage_suitcase, vintage_wooden_drawer_01, wine_barrel_01, wine_bottles_01, wooden_bookshelf_worn, wooden_bowl_02, wooden_bucket_01, wooden_crate_01, wooden_crate_02, wooden_display_shelves_01, wooden_lantern_01, wooden_table_02
+   백룸 모드에 쓴 모델(Tools/make_back_rooms.py): Television_01, WetFloorSign_01, bleach_bottle, can_rusted, cassette_player, drawer_cabinet, korean_fire_extinguisher_01, korean_public_payphone_01, metal_office_desk, metal_stool_01, metal_trash_can, office_notepads, plastic_bottle_gallon, plastic_monobloc_chair_01, security_camera_02, vintage_video_camera, wall_clock, wheelchair_01. 함께 받은 mounted_fluorescent_lights, modular_electric_cables 는 넣지 않았습니다. 등, 배관, 침대, 선반, 탁자, 보일러, 풍선, 깃발은 직접 만들었습니다.
+
+2. 바닥·벽·눈 등 표면 텍스처 — ambientCG (https://ambientcg.com)
+   CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음.
+   사용한 재질: Bark012, Bricks097, Concrete034, Fabric066, Ground048, Leather037, Marble012, Metal049A, Plaster001, RoofingTiles013A, Snow006, Tiles074, Tiles107, Wallpaper001A, Wood049, WoodFloor007, WoodSiding013
+   백룸 모드에 쓴 재질(Tools/make_back_surfaces.py): Carpet012, OfficeCeiling001, Wallpaper002A 의 결만 쓰고 무늬와 얼룩은 직접 그렸습니다.
+
+3. 집주인 인물과 걷기·뛰기 동작, 백룸 모드의 사람 여덟 명과 괴물 — Microsoft Rocketbox Avatar Library
+   (https://github.com/microsoft/Microsoft-Rocketbox) MIT 라이선스. 아래 문구를 게임과 함께 보관해야 합니다.
+   백룸 모드에 쓴 인물: Male_Adult_01, Male_Adult_08, Male_Adult_10, Business_Male_02, Female_Adult_01, Female_Adult_05, Female_Adult_12, Medical_Female_01
+   괴물은 Male_Adult_01 의 뼈를 늘이고 그림을 고쳐 만들었습니다(Tools/make_back_bodies.py).
+   백룸 모드에 쓴 동작: m/f_idle_breathe_01, m/f_idle_nervous_03, m/f_walk_neutral_01, m/f_run_neutral_01, m/f_run_fast_01, m_run_injured
+
+4. 글꼴 — Black Han Sans, Do Hyeon. SIL Open Font License 1.1. 아래 문구를 게임과 함께 보관해야 합니다.
+   Copyright 2015 The Black Han Sans Project Authors (https://github.com/zesstype/Black-Han-Sans)
+   Copyright 2018 The Do Hyeon Project Authors
+
+5. 무기 원본 모델
+   모두 CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음.
+   - 권총: "Service Pistol", Mateusz Sadek — https://polyhaven.com/a/service_pistol (나무 손잡이 부분만 쓰고 텍스처를 1K 로 다시 구움)
+   - 샷건: "Double Barrel Shotgun", Jean PFP — https://opengameart.org/content/double-barrel-shotgun (기관부만 쓰고 총열, 개머리판, 텍스처를 새로 만듦)
+   - 수류탄: "MK2 Grenade", LonesomeDucky — https://opengameart.org/content/mk2-grenade (한 덩어리로 합치고 크기를 줄임)
+
+6. 무기고·금고·현금·쪽지·폭탄에 구워 넣은 표면 텍스처 — ambientCG (https://ambientcg.com)
+   CC0 1.0. 사용한 재질: Fabric034, Metal038, Metal046A, PaintedMetal001, PaintedMetal004, Paper003, Paper005, Paper006, Wood026, Wood067, Wood095
+
+7. 도둑 모델과 동작 — Kay Lousberg (https://www.kaylousberg.com)
+   CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음.
+   - 모델: "KayKit : Adventurers Character Pack" 2.0 무료판의 Rogue_Hooded — https://kaylousberg.itch.io/kaykit-adventurers
+   - 동작 21개: "KayKit : Character Animations" 1.1 — https://kaylousberg.itch.io/kaykit-character-animations
+   키를 34cm 로 줄이고 몸 조각을 하나로 합쳤으며, 옷 색을 도둑마다 바꿀 수 있게 회색으로 고쳤습니다(Tools/make_thief.py).
+
+8. 효과음
+   모두 CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음. 게임에 맞게 자르고 섞었습니다(Tools/make_sounds.py, 백룸 모드는 Tools/make_back_sounds.py). 백룸 모드의 멀리서 들리는 음악과 신호음, 바탕 잡음은 직접 만들었습니다.
+   - BigSoundBank, Joseph SARDIN (https://bigsoundbank.com) 녹음 번호: 0005, 0013, 0164, 0165, 0173, 0193, 0208, 0243, 0303, 0339, 0340, 0373, 0397, 0437, 0438, 0489, 0532, 0595, 1137, 1162, 1416, 1576, 1577, 1588, 1660, 1795, 1796, 1801, 1807, 1808, 1984, 1988, 2142, 2212, 2355, 2357, 2452, 2453, 2454, 2857, 2890, 3061, 3062, 3211, 3363
+   - "100 CC0 metal and wood SFX", rubberduck — https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+   - "80 CC0 creature SFX", rubberduck — https://opengameart.org/content/80-cc0-creature-sfx
+   - "80 CC0 creture SFX #2", rubberduck — https://opengameart.org/content/80-cc0-creture-sfx-2
+   - "35 wooden cracks/hits/destructions", Independent.nu — https://opengameart.org/content/35-wooden-crackshitsdestructions
+   - "Explosion", TinyWorlds — https://opengameart.org/content/explosion-0
+   - "Muffled Distant Explosion", NenadSimic — https://opengameart.org/content/muffled-distant-explosion
+
+9. 게임 엔진 — Unreal Engine (https://www.unrealengine.com) Epic Games 의 Unreal Engine EULA 를 따릅니다.
+   도움강도단 uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+   Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+
+10. 백룸 모드의 웅크리기·쓰러짐·일어나기·던지기·집기·깨우기·번호 누르기·좀비 동작 — Quaternius (https://quaternius.com)
+   CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음.
+   - "Universal Animation Library" Standard 의 Crouch_Idle_Loop, Crouch_Fwd_Loop, Death01, PickUp_Table, Fixing_Kneeling, Interact
+   - "Universal Animation Library 2" Standard 의 LayToIdle, OverhandThrow, Zombie_Idle_Loop, Zombie_Walk_Fwd_Loop, Zombie_Scratch
+
+11. 백룸 모드의 안내문 글꼴 — Noto Serif KR (Copyright 2017-2023 Adobe, http://www.adobe.com/). SIL Open Font License 1.1
+   글자를 찍은 그림만 들어 있고 글꼴 파일은 넣지 않았습니다. 제목은 위의 Black Han Sans, Do Hyeon 입니다.
+
+백룸 모드의 쪽지, 기호 그림, 탈출문, 비상구 표지, 번호판은 이 게임을 위해 새로 만들었습니다(Tools/make_back_papers.py, make_back_props.py). 안내문 속 사진은 이 게임의 인물과 화면을 찍은 것입니다.
+
+그 밖의 모델(bathtub, coins, console, fir_a, fir_b, fir_far, flashlight, fridge, goldbar, kidbed, motorcycle, pc, pearls, pebble, perfume, phone, piano, piggy, ring, sack, safe, shrub, slingshot, toilet, trap_bar, trap_base, trophy, tv, wallet, washbasin), 방문, 벽난로 불꽃, 벽지와 양탄자 무늬, 삑 소리 같은 전자음, 화면 아이콘은 이 게임을 위해 새로 만든 것입니다.
+
+RPG, 로켓, 점착폭탄, 현금다발, 쪽지, 무기고, 금고도 새로 만들었습니다. 지폐는 가상의 "BANK OF DOUM" 돈입니다. 여기에 그려 넣은 글자는 윈도우에 든 글꼴(Georgia, Consolas, Impact, Ink Free)로 찍은 그림이고 글꼴 파일은 넣지 않았습니다. 마이크로소프트 글꼴 안내는 이런 그림을 게임에 넣어 파는 것을 허락합니다. 모델별 자세한 내용은 SourceAssets/props/SOURCES.md 에 있습니다.
+
+────────────────────────────────────────
+Microsoft Rocketbox — MIT License
+────────────────────────────────────────
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+────────────────────────────────────────
+Black Han Sans / Do Hyeon — SIL Open Font License 1.1
+────────────────────────────────────────
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
