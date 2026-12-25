@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>도움강도단</title>
-<meta name="description" content="작은 도둑들과 집주인이 겨루는 온라인 게임. 한 판에 8명까지. 백룸 공포 모드도 들어 있습니다.">
+<meta name="description" content="작은 도둑들과 집주인이 겨루는 온라인 게임. 한 판에 8명까지. 박물관 스테이지와 백룸 공포 모드도 들어 있습니다.">
 <meta property="og:title" content="도움강도단">
 <meta property="og:description" content="작게 숨어들어, 조용히, 전부 가져오세요. 한 판에 8명까지 함께 하는 Windows 게임.">
 <meta property="og:image" content="img/gang.jpg">
@@ -37,8 +37,10 @@ section{padding-block:clamp(56px,8vw,104px)}
 figure{margin:0}figcaption{padding-top:12px;font-size:16px}figcaption b{display:block;font-size:23px;line-height:1.3}
 .wide{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:28px}
 .wide>figure:first-child{grid-row:span 2}
+.bath{margin-top:40px}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px}
 .clip{clip-path:polygon(.4% 0,100% 1%,99.4% 100%,0 99%)}
+.museum{background:#e3d9c6}
 .back{background:var(--night);color:#dfe3dc}.back h2{color:var(--tape)}.back img{border-radius:14px}
 .warn{margin-top:36px;border:1px solid var(--tape);color:var(--tape);padding:14px 18px;display:inline-block}
 .steps{background:var(--red);color:var(--field)}
@@ -55,13 +57,13 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;marg
 </head>
 <body>
 <header>
-  <nav class="in" aria-label="이 페이지"><a href="#house">저택 털기</a><a href="#back">백룸</a><a href="#install">설치 방법</a><a href="#together">같이 하기</a></nav>
+  <nav class="in" aria-label="이 페이지"><a href="#house">저택 털기</a><a href="#museum">박물관 털기</a><a href="#back">백룸</a><a href="#install">설치 방법</a><a href="#together">같이 하기</a></nav>
   <div class="in hero">
     <h1>도움강도단</h1>
     <p>작게 숨어들어, 조용히, 전부 가져오세요.</p>
     <div class="card">
       <a class="get" id="get" href="#install">게임 내려받기</a>
-      <p>Windows 10·11 (64비트) · 무료 · 압축 파일 약 1.2GB</p>
+      <p>Windows 10·11 (64비트) · 무료 · 압축 파일 약 1.8GB</p>
     </div>
   </div>
 </header>
@@ -77,21 +79,32 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;marg
   </div>
 </div></section>
 
+<section id="museum" class="museum"><div class="in">
+  <h2>문 닫은 박물관, 남은 건 경비원뿐</h2>
+  <p class="lead">해 질 무렵 문을 닫은 박물관에서 전시품을 훔칩니다. 공룡 뼈가 선 중앙 홀을 지나면 보물실이 있습니다. 집주인 대신 경비원이 지키고, 박물관에만 있는 규칙이 세 가지 더해집니다.</p>
+  <div class="wide">
+    <figure><img class="clip" src="img/museum.jpg" width="1280" height="720" loading="lazy" alt="해 질 무렵의 석조 박물관 정면과 문 앞에 선 경비원. 왼쪽에 도둑들의 천막이 있다"><figcaption><b>경비원</b>집주인처럼 덫, 스캐너, CCTV로 도둑을 찾습니다. 도둑들은 마당의 천막으로 전시품을 나릅니다.</figcaption></figure>
+    <figure><img class="clip" src="img/laser.jpg" width="1280" height="720" loading="lazy" alt="붉은 벽의 보물실. 유리 진열장 둘레로 붉은 레이저가 지나가고 도둑이 바깥에서 바라본다"><figcaption><b>레이저와 유리 진열장</b>레이저에 닿으면 경비원에게 위치가 알려집니다. 진열장은 깨면 빠르지만 소리가 크고, 조용히 열면 7초가 걸립니다.</figcaption></figure>
+    <figure><img class="clip" src="img/statue.jpg" width="1280" height="720" loading="lazy" alt="받침대 위에 두 팔을 든 채 굳은 돌 도둑 조각상"><figcaption><b>조각상 흉내</b>빈 받침대에 올라가 가만히 있으면 전시품처럼 보입니다. 진짜 조각상도 섞여 있습니다.</figcaption></figure>
+  </div>
+</div></section>
+
 <section id="back" class="back"><div class="in">
   <h2>백룸: 소리를 내면 들킨다</h2>
   <p class="lead">오래된 비디오테이프에 찍힌 끝없는 방에서 빠져나가는 공포 모드입니다. 괴물은 앞을 보지 못합니다. 대신 발소리와 목소리가 울릴 때마다 그 둘레가 선으로 드러납니다.</p>
   <div class="wide">
     <figure><img src="img/sonar.jpg" width="1280" height="720" loading="lazy" alt="괴물의 화면. 어둠 속에서 소리의 파문이 문과 사람의 윤곽을 그린다"><figcaption><b>괴물이 보는 화면</b>웅크리고 걸으면 소리가 나지 않습니다. 뛰면 멀리까지 들립니다. 깡통을 던져 엉뚱한 곳으로 부를 수도 있습니다.</figcaption></figure>
-    <figure><img src="img/monster.jpg" width="1280" height="720" loading="lazy" alt="노란 기둥 사이로 다가오는 팔이 긴 괴물"><figcaption><b>한 번은 기절, 두 번은 죽음</b>괴물은 사람보다 빠릅니다.</figcaption></figure>
-    <figure><img src="img/door.jpg" width="1280" height="720" loading="lazy" alt="붉은 손과 물결 기호가 그려진 문과 번호판"><figcaption><b>나가는 문</b>찢어진 그림 세 조각으로 문을 찾고, 쪽지에서 비밀번호 네 자리를 알아냅니다.</figcaption></figure>
+    <figure><img src="img/monster.jpg" width="1280" height="720" loading="lazy" alt="노란 기둥 사이로 다가오는 팔이 긴 괴물"><figcaption><b>한 번은 기절, 두 번은 죽음</b>괴물은 사람보다 빠르고, 사람들이 했던 말을 그대로 따라 합니다. 죽은 뒤에는 남은 사람을 골라 1인칭이나 3인칭으로 지켜봅니다.</figcaption></figure>
+    <figure><img src="img/door.jpg" width="1280" height="720" loading="lazy" alt="붉은 손과 물결 기호가 그려진 문과 번호판"><figcaption><b>나가는 문</b>찢어진 그림 세 조각으로 문을 찾고, 쪽지에서 비밀번호 네 자리를 알아냅니다. 찾은 쪽지는 벽에 다시 붙여 동료에게 보여 줄 수 있습니다.</figcaption></figure>
   </div>
+  <figure class="bath"><img src="img/bath.jpg" width="1280" height="720" loading="lazy" alt="청록색 물이 찬 넓은 탕과 타일 기둥이 늘어선 낡은 대형 목욕탕"><figcaption><b>두 번째 맵, 대형 목욕탕</b>바닥 곳곳이 물에 잠겨 있습니다. 물을 밟으면 소리가 크게 울려 멀리 있는 괴물에게도 들립니다.</figcaption></figure>
   <p class="warn">갑자기 놀래는 장면, 큰 소리, 화면 깜빡임이 있습니다.</p>
 </div></section>
 
 <section id="install" class="steps"><div class="in">
   <h2>설치할 것 없이 세 단계</h2>
   <ol>
-    <li><h3>내려받기</h3><p>DoumGang.zip 한 개입니다. 약 1.2GB라 몇 분 걸릴 수 있습니다.</p></li>
+    <li><h3>내려받기</h3><p>DoumGang.zip 한 개입니다. 약 1.8GB라 몇 분 걸릴 수 있습니다.</p></li>
     <li><h3>압축 풀기</h3><p>파일을 오른쪽 클릭하고 "압축 풀기"를 고릅니다. 압축 파일 안에서 바로 켜면 실행되지 않습니다.</p></li>
     <li><h3>DoumGang.exe 켜기</h3><p>처음 한 번은 1분쯤 걸릴 수 있습니다. 아무것도 뜨지 않아도 잠시 기다려 주세요.</p></li>
   </ol>
@@ -107,18 +120,18 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;marg
     <ul>
       <li><h3>방장</h3><p>"방 만들기"를 누르고 화면 위의 코드를 친구에게 알려 줍니다. 게임 시간, 집주인 수, AI 수도 방장이 정합니다.</p></li>
       <li><h3>친구</h3><p>코드를 적고 "참가"를 누릅니다. 들어가는 데 10초쯤 걸립니다.</p></li>
-      <li><h3>보이스톡</h3><p>가까이 있으면 크게, 멀면 작게 들립니다. B를 누르면 내 마이크가 꺼집니다.</p></li>
+      <li><h3>보이스톡</h3><p>가까이 있으면 크게, 멀면 작게 들립니다. B를 누르면 내 마이크가 꺼집니다. 백룸에서 괴물이 내 말을 따라 하는 것이 싫으면 Esc 창에서 막습니다.</p></li>
     </ul>
   </div>
-  <img class="clip" src="img/room.jpg" width="1280" height="720" loading="lazy" alt="대기실. 집주인 세 명과 도둑 세 명의 수배 전단이 걸려 있고 오른쪽에서 게임 시간과 집주인 수를 고른다">
+  <img class="clip" src="img/room.jpg" width="1280" height="720" loading="lazy" alt="대기실. 집주인 세 명과 도둑 세 명의 수배 전단이 걸려 있고 오른쪽에서 게임 모드와 시간, 집주인 수를 고른다">
 </div></section>
 </main>
 
 <footer><div class="in">
   <dl>
-    <div><dt>필요한 것</dt><dd>Windows 10 또는 11 (64비트), DirectX 12와 셰이더 모델 6.6을 쓸 수 있는 그래픽 카드, 빈 공간 3GB</dd></div>
-    <div><dt>버전</dt><dd>2026년 12월 24일. 함께 하려면 모두 같은 버전이어야 합니다.</dd></div>
-    <div><dt>받은 파일 확인 (SHA-256)</dt><dd><code id="sum">9cb4f3a6a9856e6770d042deddc90ea5032e4b51880414b23acef1edd8a8aea8</code></dd></div>
+    <div><dt>필요한 것</dt><dd>Windows 10 또는 11 (64비트), DirectX 12와 셰이더 모델 6.6을 쓸 수 있는 그래픽 카드, 빈 공간 5GB</dd></div>
+    <div><dt>버전</dt><dd>1.3 (2026년 12월 25일). 함께 하려면 모두 같은 버전이어야 합니다.</dd></div>
+    <div><dt>받은 파일 확인 (SHA-256)</dt><dd><code id="sum">8409b690c40d775a9cefa9a5b897c2e3aabf4d3e47c256d10a30c3133c9f02e3</code></dd></div>
   </dl>
   <p>모델, 소리, 글꼴의 출처와 사용 조건은 <a href="CREDITS.txt">CREDITS.txt</a>와 <a href="NOTICES.txt">NOTICES.txt</a>에 있습니다. Unreal Engine으로 만들었습니다.</p>
 </div></footer>

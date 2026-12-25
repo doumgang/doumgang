@@ -11,7 +11,7 @@
    사용한 재질: Bark012, Bricks097, Concrete034, Fabric066, Ground048, Leather037, Marble012, Metal049A, Plaster001, RoofingTiles013A, Snow006, Tiles074, Tiles107, Wallpaper001A, Wood049, WoodFloor007, WoodSiding013
    백룸 모드에 쓴 재질(Tools/make_back_surfaces.py): Carpet012, OfficeCeiling001, Wallpaper002A 의 결만 쓰고 무늬와 얼룩은 직접 그렸습니다.
 
-3. 집주인 인물과 걷기·뛰기 동작, 백룸 모드의 사람 여덟 명과 괴물 — Microsoft Rocketbox Avatar Library
+3. 집주인과 박물관 경비원 인물, 걷기·뛰기 동작, 백룸 모드의 사람 여덟 명과 괴물 — Microsoft Rocketbox Avatar Library
    (https://github.com/microsoft/Microsoft-Rocketbox) MIT 라이선스. 아래 문구를 게임과 함께 보관해야 합니다.
    백룸 모드에 쓴 인물: Male_Adult_01, Male_Adult_08, Male_Adult_10, Business_Male_02, Female_Adult_01, Female_Adult_05, Female_Adult_12, Medical_Female_01
    괴물은 Male_Adult_01 의 뼈를 늘이고 그림을 고쳐 만들었습니다(Tools/make_back_bodies.py).
@@ -45,6 +45,7 @@
    - "35 wooden cracks/hits/destructions", Independent.nu — https://opengameart.org/content/35-wooden-crackshitsdestructions
    - "Explosion", TinyWorlds — https://opengameart.org/content/explosion-0
    - "Muffled Distant Explosion", NenadSimic — https://opengameart.org/content/muffled-distant-explosion
+   - "Glass Break", Till Behrend — https://opengameart.org/content/glass-break
 
 9. 게임 엔진 — Unreal Engine (https://www.unrealengine.com) Epic Games 의 Unreal Engine EULA 를 따릅니다.
    도움강도단 uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
@@ -58,6 +59,22 @@
 11. 백룸 모드의 안내문 글꼴 — Noto Serif KR (Copyright 2017-2023 Adobe, http://www.adobe.com/). SIL Open Font License 1.1
    글자를 찍은 그림만 들어 있고 글꼴 파일은 넣지 않았습니다. 제목은 위의 Black Han Sans, Do Hyeon 입니다.
 
+12. 박물관 스테이지의 전시품 스캔과 그림 — The Metropolitan Museum of Art, Open Access (https://www.metmuseum.org/openaccess)
+   CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음. 이 게임은 미술관과 관계가 없고 미술관이 후원하거나 인증한 것이 아닙니다.
+   주소는 https://www.metmuseum.org/art/collection/search/<번호> 입니다. 면 수를 줄이고 부서진 곳을 막고 받침을 새로 만들었습니다(Tools/museum_scans.py).
+   - 3D 스캔: 24671(왕의 갑옷), 854888(사자 석관), 775805(우물 난간), 248501(스핑크스), 485529(청동 조각), 242019(사제상), 242408(수염 난 머리), 503523(칠현금), 243822(금도금 그릇), 243838(피알레), 544887(호루스), 329077(구리 머리), 244498(청동 황소), 444585(촛대), 450513(주전자), 454601(후카), 315119(올빼미 방패)
+   - 그림(저작권이 끝난 작품): 436535, 436524, 436532(빈센트 반 고흐), 437881(요하네스 페르메이르), 437397(렘브란트), 45434(가쓰시카 호쿠사이), 435809(피터르 브뤼헐), 11417(이매뉴얼 로이체), 436575(엘 그레코), 435882(폴 세잔), 436947(에두아르 마네), 438817(에드가 드가)
+
+13. 박물관 스테이지의 공룡과 매머드 뼈 — Smithsonian Institution, Open Access (https://3d.si.edu)
+   CC0 1.0. "Triceratops horridus" 와 "Mammuthus primigenius" 스캔. 자세를 바로 세우고 매머드의 뼈 색은 새로 만들었습니다. 이 게임은 스미스소니언과 관계가 없습니다.
+
+박물관 스테이지에 쓴 그 밖의 자료: 경비원 두 명은 3번의 Microsoft Rocketbox(Security_Male_01, Security_Female_01), 아래 모델과 재질은 1번의 Poly Haven, 유리 깨지는 소리는 8번에 있습니다.
+   - 모델: antique_estoc, kite_shield, gothic_statue, lion_head, horse_head, bull_head, cannon_01, dutch_ship_medium, painted_wooden_bench, seadogs_compass, brass_vase_02, brass_vase_04, ceramic_vase_03, vintage_flashlight, vintage_microscope
+   - 재질: herringbone_parquet, marble_01, marble_tiles, terrazzo_tiles, dark_paneled_wood, velour_velvet
+   - 이름표와 안내 그림의 글자는 Noto Sans KR(Copyright 2014-2021 Adobe, http://www.adobe.com/), Noto Serif KR 로 찍은 그림이고 글꼴 파일은 넣지 않았습니다. SIL Open Font License 1.1
+   - 건물, 마당, 진열장, 레이저 기둥, 받침대, 조명, 가구, 분해해서 나오는 조각 일부(점토로 만든 듯한 용, 천체 관측기, 화구 상자 등), 경보음은 이 게임을 위해 새로 만들었습니다.
+
+대형 목욕탕 맵의 타일, 물, 소품, 표지판은 이 게임을 위해 새로 만들었습니다(Tools/make_bath_surfaces.py, make_bath_rooms.py, make_bath_signs.py). 안내 방송의 차임과 목소리도 프로그램으로 지어낸 소리입니다.
 백룸 모드의 쪽지, 기호 그림, 탈출문, 비상구 표지, 번호판은 이 게임을 위해 새로 만들었습니다(Tools/make_back_papers.py, make_back_props.py). 안내문 속 사진은 이 게임의 인물과 화면을 찍은 것입니다.
 
 그 밖의 모델(bathtub, coins, console, fir_a, fir_b, fir_far, flashlight, fridge, goldbar, kidbed, motorcycle, pc, pearls, pebble, perfume, phone, piano, piggy, ring, sack, safe, shrub, slingshot, toilet, trap_bar, trap_base, trophy, tv, wallet, washbasin), 방문, 벽난로 불꽃, 벽지와 양탄자 무늬, 삑 소리 같은 전자음, 화면 아이콘은 이 게임을 위해 새로 만든 것입니다.
