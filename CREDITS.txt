@@ -11,10 +11,12 @@
    사용한 재질: Bark012, Bricks097, Concrete034, Fabric066, Ground048, Leather037, Marble012, Metal049A, Plaster001, RoofingTiles013A, Snow006, Tiles074, Tiles107, Wallpaper001A, Wood049, WoodFloor007, WoodSiding013
    백룸 모드에 쓴 재질(Tools/make_back_surfaces.py): Carpet012, OfficeCeiling001, Wallpaper002A 의 결만 쓰고 무늬와 얼룩은 직접 그렸습니다.
 
-3. 집주인과 박물관 경비원 인물, 걷기·뛰기 동작, 백룸 모드의 사람 여덟 명과 괴물 — Microsoft Rocketbox Avatar Library
+3. 집주인과 박물관 경비원 인물, 걷기·뛰기 동작, 백룸 모드의 사람 여덟 명과 괴물, 변신 모드의 열두 사람 — Microsoft Rocketbox Avatar Library
    (https://github.com/microsoft/Microsoft-Rocketbox) MIT 라이선스. 아래 문구를 게임과 함께 보관해야 합니다.
    백룸 모드에 쓴 인물: Male_Adult_01, Male_Adult_08, Male_Adult_10, Business_Male_02, Female_Adult_01, Female_Adult_05, Female_Adult_12, Medical_Female_01
    괴물은 Male_Adult_01 의 뼈를 늘이고 그림을 고쳐 만들었습니다(Tools/make_back_bodies.py).
+   변신 모드의 열두 사람은 백룸 모드의 여덟 명, 박물관 경비원 두 명(Security_Male_01, Security_Female_01), Medical_Male_01, Construction_Female_01 입니다. 옷 색을 바꾸고 경비원의 권총을 떼어 냈습니다(Tools/make_shift_people.py).
+   변신 모드의 괴물은 얼굴만 집주인 인물을 야위게 고치고 입을 찢어 만들었습니다. 몸, 손, 옷, 머리카락, 동작은 이 게임을 위해 새로 만들었습니다(Tools/make_shift_beast.py).
    백룸 모드에 쓴 동작: m/f_idle_breathe_01, m/f_idle_nervous_03, m/f_walk_neutral_01, m/f_run_neutral_01, m/f_run_fast_01, m_run_injured
 
 4. 글꼴 — Black Han Sans, Do Hyeon. SIL Open Font License 1.1. 아래 문구를 게임과 함께 보관해야 합니다.
@@ -37,7 +39,7 @@
    키를 34cm 로 줄이고 몸 조각을 하나로 합쳤으며, 옷 색을 도둑마다 바꿀 수 있게 회색으로 고쳤습니다(Tools/make_thief.py).
 
 8. 효과음
-   모두 CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음. 게임에 맞게 자르고 섞었습니다(Tools/make_sounds.py, 백룸 모드는 Tools/make_back_sounds.py). 백룸 모드의 멀리서 들리는 음악과 신호음, 바탕 잡음은 직접 만들었습니다.
+   모두 CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음. 게임에 맞게 자르고 섞었습니다(Tools/make_sounds.py, 백룸 모드는 Tools/make_back_sounds.py, 변신 모드는 Tools/make_shift_sounds.py). 백룸 모드의 멀리서 들리는 음악과 신호음, 바탕 잡음, 변신 모드의 사이렌과 신호음, 기계의 낮은 울림은 직접 만들었습니다.
    - BigSoundBank, Joseph SARDIN (https://bigsoundbank.com) 녹음 번호: 0005, 0013, 0164, 0165, 0173, 0193, 0208, 0243, 0303, 0339, 0340, 0373, 0397, 0437, 0438, 0489, 0532, 0595, 1137, 1162, 1416, 1576, 1577, 1588, 1660, 1795, 1796, 1801, 1807, 1808, 1984, 1988, 2142, 2212, 2355, 2357, 2452, 2453, 2454, 2857, 2890, 3061, 3062, 3211, 3363
    - "100 CC0 metal and wood SFX", rubberduck — https://opengameart.org/content/100-cc0-metal-and-wood-sfx
    - "80 CC0 creature SFX", rubberduck — https://opengameart.org/content/80-cc0-creature-sfx
