@@ -15,8 +15,11 @@
    (https://github.com/microsoft/Microsoft-Rocketbox) MIT 라이선스. 아래 문구를 게임과 함께 보관해야 합니다.
    백룸 모드에 쓴 인물: Male_Adult_01, Male_Adult_08, Male_Adult_10, Business_Male_02, Female_Adult_01, Female_Adult_05, Female_Adult_12, Medical_Female_01
    괴물은 Male_Adult_01 의 뼈를 늘이고 그림을 고쳐 만들었습니다(Tools/make_back_bodies.py).
+   백룸의 괴물은 Male_Adult_01 을 늘이고 새로 새겨 만들었습니다(Tools/make_back_monster.py).
+   백룸의 아기 인형의 얼굴과 팔다리 — "Baby" by darksoundlab (https://sketchfab.com/3d-models/baby-452ee1d9783e49f2a480fca806014b91)
+   CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 고친 것: 겉면을 낡은 비닐 인형처럼 새로 칠하고, 눈을 검은 유리로 바꾸고, 몸통을 천으로 만들어 바꿨습니다. 동작은 직접 만들었습니다(Tools/make_back_baby.py).
    변신 모드의 열두 사람은 백룸 모드의 여덟 명, 박물관 경비원 두 명(Security_Male_01, Security_Female_01), Medical_Male_01, Construction_Female_01 입니다. 옷 색을 바꾸고 경비원의 권총을 떼어 냈습니다(Tools/make_shift_people.py).
-   변신 모드의 괴물은 얼굴만 집주인 인물을 야위게 고치고 입을 찢어 만들었습니다. 몸, 손, 옷, 머리카락, 동작은 이 게임을 위해 새로 만들었습니다(Tools/make_shift_beast.py).
+   변신 모드의 괴물은 얼굴만 Female_Adult_01 을 가면처럼 펴고 표정과 비율을 바꿔 만들었습니다. 몸, 손발, 옷, 동작은 이 게임을 위해 새로 만들었습니다(Tools/make_shift_beast.py).
    백룸 모드에 쓴 동작: m/f_idle_breathe_01, m/f_idle_nervous_03, m/f_walk_neutral_01, m/f_run_neutral_01, m/f_run_fast_01, m_run_injured
 
 4. 글꼴 — Black Han Sans, Do Hyeon. SIL Open Font License 1.1. 아래 문구를 게임과 함께 보관해야 합니다.

@@ -37,7 +37,7 @@ section{padding-block:clamp(56px,8vw,104px)}
 figure{margin:0}figcaption{padding-top:12px;font-size:16px}figcaption b{display:block;font-size:23px;line-height:1.3}
 .wide{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:28px}
 .wide>figure:first-child{grid-row:span 2}
-.bath{margin-top:40px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:40px}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px}
 .clip{clip-path:polygon(.4% 0,100% 1%,99.4% 100%,0 99%)}
 .museum{background:#e3d9c6}
@@ -52,7 +52,7 @@ li{counter-increment:n}li::before{content:counter(n);display:block;font:400 84px
 .room ul{margin:24px 0 0;padding:0;list-style:none}.room li{border-top:2px solid var(--brown);padding:14px 0}.room li::before{content:none}
 footer{background:var(--brown);color:var(--paper);padding-block:48px 56px;font-size:15px}
 dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin:0 0 28px}dt{font:400 20px "Do Hyeon",sans-serif;color:var(--tape)}dd{margin:0}code{font-size:13px;word-break:break-all}
-@media(max-width:820px){.wide,.three,ol,.room,dl{grid-template-columns:minmax(0,1fr)}header{background-position:30% 50%}header::before{background:#141b2399}li::before{font-size:64px}h1{font-size:clamp(52px,17vw,110px)}}
+@media(max-width:820px){.wide,.pair,.three,ol,.room,dl{grid-template-columns:minmax(0,1fr)}header{background-position:30% 50%}header::before{background:#141b2399}li::before{font-size:64px}h1{font-size:clamp(52px,17vw,110px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -92,13 +92,16 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;marg
 
 <section id="back" class="back"><div class="in">
   <h2>백룸: 소리를 내면 들킨다</h2>
-  <p class="lead">오래된 비디오테이프에 찍힌 끝없는 방에서 빠져나가는 공포 모드입니다. 괴물은 앞을 보지 못합니다. 대신 발소리와 목소리가 울릴 때마다 그 둘레가 선으로 드러납니다.</p>
+  <p class="lead">오래된 비디오테이프에 찍힌 끝없는 방에서 빠져나가는 공포 모드입니다. 괴물은 둘이고, 대기실에서 고릅니다. Long Men은 앞을 보지 못하는 대신 발소리와 목소리가 울릴 때마다 그 둘레를 선으로 봅니다. Crawler는 천장을 기어 옵니다.</p>
   <div class="wide">
-    <figure><img src="img/sonar.jpg" width="1280" height="720" loading="lazy" alt="괴물의 화면. 어둠 속에서 소리의 파문이 문과 사람의 윤곽을 그린다"><figcaption><b>괴물이 보는 화면</b>웅크리고 걸으면 소리가 나지 않습니다. 뛰면 멀리까지 들립니다. 깡통을 던져 엉뚱한 곳으로 부를 수도 있습니다.</figcaption></figure>
-    <figure><img src="img/monster.jpg" width="1280" height="720" loading="lazy" alt="노란 기둥 사이로 다가오는 팔이 긴 괴물"><figcaption><b>한 번은 기절, 두 번은 처형</b>괴물은 사람보다 빠르고, 사람들이 했던 말을 그대로 따라 합니다. 붙잡힌 사람의 비명은 가까이 숨은 동료까지 괴물에게 드러냅니다. 죽은 뒤에는 남은 사람을 골라 1인칭이나 3인칭으로 지켜봅니다.</figcaption></figure>
+    <figure><img src="img/sonar.jpg" width="1280" height="720" loading="lazy" alt="괴물의 화면. 어둠 속에서 소리의 파문이 문과 사람의 윤곽을 그린다"><figcaption><b>Long Men이 보는 화면</b>웅크리고 걸으면 소리가 나지 않습니다. 하지만 오래 웅크리고 있으면 뒤에서 무언가 기어옵니다. 깡통을 던져 괴물을 엉뚱한 곳으로 부를 수도 있습니다.</figcaption></figure>
+    <figure><img src="img/monster.jpg" width="1280" height="720" loading="lazy" alt="노란 복도에서 팔이 긴 괴물이 한 사람을 붙잡아 들어 올린다"><figcaption><b>한 번은 기절, 두 번은 처형</b>Long Men은 사람보다 빠르고, 사람들이 했던 말을 그대로 따라 합니다. 붙잡힌 사람의 비명은 가까이 숨은 동료까지 괴물에게 드러냅니다. 죽은 뒤에는 남은 사람을 골라 1인칭이나 3인칭으로 지켜봅니다.</figcaption></figure>
     <figure><img src="img/door.jpg" width="1280" height="720" loading="lazy" alt="붉은 손과 물결 기호가 그려진 문과 번호판"><figcaption><b>나가는 문</b>찢어진 그림 세 조각으로 문을 찾고, 쪽지에서 비밀번호 네 자리를 알아냅니다. 찾은 쪽지는 벽에 다시 붙여 동료에게 보여 줄 수 있습니다.</figcaption></figure>
   </div>
-  <figure class="bath"><img src="img/bath.jpg" width="1280" height="720" loading="lazy" alt="청록색 물이 찬 넓은 탕과 타일 기둥이 늘어선 낡은 대형 목욕탕"><figcaption><b>두 번째 맵, 대형 목욕탕</b>바닥 곳곳이 물에 잠겨 있습니다. 물을 밟으면 소리가 크게 울려 멀리 있는 괴물에게도 들립니다.</figcaption></figure>
+  <div class="pair">
+    <figure><img src="img/crawler.jpg" width="1280" height="720" loading="lazy" alt="불이 꺼진 방의 천장에 거꾸로 매달린 검은 몸과 하얀 얼굴"><figcaption><b>천장을 기는 Crawler</b>둘레의 등이 꺼지면 가까이 온 것입니다. 소리는 듣지 못하지만, 천장을 올려다본 사람을 따라갑니다. 머리 위까지 오면 웅크려야 손이 닿지 않습니다.</figcaption></figure>
+    <figure><img src="img/bath.jpg" width="1280" height="720" loading="lazy" alt="청록색 물이 찬 넓은 탕과 타일 기둥이 늘어선 낡은 대형 목욕탕"><figcaption><b>두 번째 맵, 대형 목욕탕</b>바닥 곳곳이 물에 잠겨 있습니다. 물을 밟으면 소리가 크게 울려 멀리 있는 Long Men에게도 들립니다.</figcaption></figure>
+  </div>
   <p class="warn">갑자기 놀래는 장면, 큰 소리, 화면 깜빡임이 있습니다.</p>
 </div></section>
 
@@ -107,7 +110,7 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;marg
   <p class="lead">폐쇄된 지하 연구 시설에 갇힌 사람들 사이에 술래가 섞여 있습니다. 미션을 모두 마치면 사람들이 이기고, 술래는 들키지 않게 하나씩 없애야 합니다. AI를 합쳐 5명부터 12명까지 함께 하는 1인칭 추리 모드입니다.</p>
   <div class="wide">
     <figure><img src="img/meeting.jpg" width="1280" height="720" loading="lazy" alt="둥근 탁자의 빨간 버튼을 둘러싸고 선 연구원들. 한 사람의 이름표에 투표 표시가 붙어 있다"><figcaption><b>회의와 투표</b>시체를 신고하거나 빨간 버튼을 누르면 모두 모입니다. 의심되는 사람을 바라보고 클릭하면 한 표입니다.</figcaption></figure>
-    <figure><img src="img/claw.jpg" width="1280" height="720" loading="lazy" alt="괴물로 변신한 술래의 화면. 긴 손톱이 달린 팔 너머로 복도에 선 사람이 보인다"><figcaption><b>술래</b>미션을 하는 척하다가 R로 변신합니다. 변신은 몇십 초뿐이고, 소리가 가까운 사람에게 들립니다.</figcaption></figure>
+    <figure><img src="img/claw.jpg" width="1280" height="720" loading="lazy" alt="괴물로 변신한 술래의 화면. 검은 두 팔이 연구원의 어깨를 움켜쥐고 있다"><figcaption><b>술래</b>미션을 하는 척하다가 R로 변신합니다. 변신은 몇십 초뿐이고, 소리가 가까운 사람에게 들립니다.</figcaption></figure>
     <figure><img src="img/dark.jpg" width="1280" height="720" loading="lazy" alt="전기가 나간 복도에서 손전등 불빛에 드러난 연구원들"><figcaption><b>방해</b>술래는 불을 끄고, 문을 잠그고, 가짜 소리를 냅니다. 죽은 사람은 유령이 되어 남은 미션을 돕습니다.</figcaption></figure>
   </div>
   <p class="warn">갑자기 놀래는 장면과 핏자국, 큰 소리가 있습니다.</p>
@@ -150,8 +153,8 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;marg
 <footer><div class="in">
   <dl>
     <div><dt>필요한 것</dt><dd>Windows 10 또는 11 (64비트), DirectX 12와 셰이더 모델 6.6을 쓸 수 있는 그래픽 카드(그래픽 메모리 4GB 이상 권장), 메모리 8GB 이상(16GB 권장), 빈 공간 5GB</dd></div>
-    <div><dt>버전</dt><dd>1.5 (2026년 12월 27일). 함께 하려면 모두 같은 버전이어야 합니다.</dd></div>
-    <div><dt>받은 파일 확인 (SHA-256)</dt><dd><code id="sum">adc74e7acaf543d819fee1238e3e824c28b32187eff2482749cdec624e757f09</code></dd></div>
+    <div><dt>버전</dt><dd>1.6 (2026년 12월 27일). 함께 하려면 모두 같은 버전이어야 합니다.</dd></div>
+    <div><dt>받은 파일 확인 (SHA-256)</dt><dd><code id="sum">2017b062c4003928b063612c94231edd9c9468759b879346129529ca1e95f231</code></dd></div>
   </dl>
   <p>모델, 소리, 글꼴의 출처와 사용 조건은 <a href="CREDITS.txt">CREDITS.txt</a>와 <a href="NOTICES.txt">NOTICES.txt</a>에 있습니다. Unreal Engine으로 만들었습니다.</p>
 </div></footer>
