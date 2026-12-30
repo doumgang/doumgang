@@ -4,22 +4,24 @@
    CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음.
    대부분은 원본 그대로의 고화질 모델입니다(Tools/make_props_hd.py). 몇 개는 게임에 맞게 면 수와 텍스처 크기를 줄인 것을 씁니다.
    사용한 모델: ArmChair_01, Camera_01, Chandelier_01, Chandelier_02, Chandelier_03, ClassicConsole_01, ClassicNightstand_01, CoffeeTable_01, Drill_01, GothicBed_01, GothicCabinet_01, GothicCommode_01, GreenChair_01, Ottoman_01, SchoolChair_01, Sofa_01, Ukulele_01, WoodenTable_01, alarm_clock_01, ammo_box, antique_ceramic_vase_01, antique_katana_01, bolt_action_rifle_7_62, book_encyclopedia_set_01, brass_candleholders, brass_goblets, brass_pot_01, brass_vase_01, brass_vase_03, cardboard_box_01, carved_wooden_elephant, ceramic_vase_01, ceramic_vase_02, ceramic_vase_04, chinese_commode, circuit_board, classic_laptop, concrete_cat_statue, cross_pein_hammer, crowbar_01, dartboard, dead_tree_trunk_02, desk_lamp_arm_01, dining_chair_02, electric_stove, fancy_picture_frame_01, fancy_picture_frame_02, flathead_screwdriver, food_apple_01, gallinera_table, hanging_picture_frame_03, horse_statue_01, jug_01, lantern_chandelier_01, mantel_clock_01, marble_bust_01, metal_jerrycan_green, metal_tool_chest, modern_ceiling_lamp_01, modern_wooden_cabinet, old_tyre, ornate_mirror_01, painted_wooden_cabinet, plastic_crate_01, pot_enamel_01, potted_plant_02, potted_plant_04, rock_moss_set_01, rubber_duck_toy, rusted_wheel_rim_02, security_camera_01, spray_paint_bottles_02, street_lamp_01, tea_set_01, throw_pillows_01, treasure_chest, tree_stump_01, utility_box_01, vintage_grandfather_clock_01, vintage_microwave, vintage_pocket_watch, vintage_suitcase, vintage_wooden_drawer_01, wine_barrel_01, wine_bottles_01, wooden_bookshelf_worn, wooden_bowl_02, wooden_bucket_01, wooden_crate_01, wooden_crate_02, wooden_display_shelves_01, wooden_lantern_01, wooden_table_02
+   도둑이 입는 것에 쓴 모델(Tools/make_skin_models.py, 면 수와 텍스처 크기를 줄임): fishermans_hat(PierreB3D), plunger(James Ray Cock), strawberry_chocolate_cake(Kuutti Siitonen), round_spectacles(Sean Buckley, 안경알을 뺌), croissant(Dario Barresi, Greg Zaal), lifebuoy(Hank Kaamura), lambis_shell(Kuutti Siitonen), kite_shield(Ulan Cabanilla)
+   장난 도구와 방해꾼에 쓴 모델(Tools/make_prank_models.py, 면 수와 텍스처 크기를 줄임): brass_pan_01(Rico Cilliers), street_rat(Sean Buckley, 뼈를 새로 넣음), garden_gnome(Bhargav Kubal). 도둑 대포는 이미 쓰던 cannon_01 을 포신과 받침으로 나눈 것입니다.
    백룸 모드에 쓴 모델(Tools/make_back_rooms.py): Television_01, WetFloorSign_01, bleach_bottle, can_rusted, cassette_player, drawer_cabinet, korean_fire_extinguisher_01, korean_public_payphone_01, metal_office_desk, metal_stool_01, metal_trash_can, office_notepads, plastic_bottle_gallon, plastic_monobloc_chair_01, security_camera_02, vintage_video_camera, wall_clock, wheelchair_01. 함께 받은 mounted_fluorescent_lights, modular_electric_cables 는 넣지 않았습니다. 등, 배관, 침대, 선반, 탁자, 보일러, 풍선, 깃발은 직접 만들었습니다.
+   하늘 사진(HDRI, Tools/make_sky.ps1 로 해를 누르고 방향을 맞춰 씁니다): 저택 Kloofendal 48d Partly Cloudy (Pure Sky) — Greg Zaal, Jarod Guest / 박물관 Belfast Sunset (Pure Sky) — Dimitrios Savva, Greg Zaal, Jarod Guest
 
 2. 바닥·벽·눈 등 표면 텍스처 — ambientCG (https://ambientcg.com)
    CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음.
    사용한 재질: Bark012, Bricks097, Concrete034, Fabric066, Ground048, Leather037, Marble012, Metal049A, Plaster001, RoofingTiles013A, Snow006, Tiles074, Tiles107, Wallpaper001A, Wood049, WoodFloor007, WoodSiding013
    백룸 모드에 쓴 재질(Tools/make_back_surfaces.py): Carpet012, OfficeCeiling001, Wallpaper002A 의 결만 쓰고 무늬와 얼룩은 직접 그렸습니다.
 
-3. 집주인과 박물관 경비원 인물, 걷기·뛰기 동작, 백룸 모드의 사람 여덟 명과 괴물, 변신 모드의 열두 사람 — Microsoft Rocketbox Avatar Library
+3. 박물관 경비원 인물, 집주인과 경비원의 걷기·뛰기 동작, 백룸 모드의 사람 여덟 명과 괴물 — Microsoft Rocketbox Avatar Library
    (https://github.com/microsoft/Microsoft-Rocketbox) MIT 라이선스. 아래 문구를 게임과 함께 보관해야 합니다.
    백룸 모드에 쓴 인물: Male_Adult_01, Male_Adult_08, Male_Adult_10, Business_Male_02, Female_Adult_01, Female_Adult_05, Female_Adult_12, Medical_Female_01
    괴물은 Male_Adult_01 의 뼈를 늘이고 그림을 고쳐 만들었습니다(Tools/make_back_bodies.py).
    백룸의 괴물은 Male_Adult_01 을 늘이고 새로 새겨 만들었습니다(Tools/make_back_monster.py).
    백룸의 아기 인형의 얼굴과 팔다리 — "Baby" by darksoundlab (https://sketchfab.com/3d-models/baby-452ee1d9783e49f2a480fca806014b91)
    CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 고친 것: 겉면을 낡은 비닐 인형처럼 새로 칠하고, 눈을 검은 유리로 바꾸고, 몸통을 천으로 만들어 바꿨습니다. 동작은 직접 만들었습니다(Tools/make_back_baby.py).
-   변신 모드의 열두 사람은 백룸 모드의 여덟 명, 박물관 경비원 두 명(Security_Male_01, Security_Female_01), Medical_Male_01, Construction_Female_01 입니다. 옷 색을 바꾸고 경비원의 권총을 떼어 냈습니다(Tools/make_shift_people.py).
-   변신 모드의 괴물은 얼굴만 Female_Adult_01 을 가면처럼 펴고 표정과 비율을 바꿔 만들었습니다. 몸, 손발, 옷, 동작은 이 게임을 위해 새로 만들었습니다(Tools/make_shift_beast.py).
+   천장을 기는 괴물(Crawler)은 얼굴만 Female_Adult_01 을 가면처럼 펴고 표정과 비율을 바꿔 만들었습니다. 몸, 손발, 옷, 동작은 이 게임을 위해 새로 만들었습니다(Tools/beast_kit.py, Tools/make_back_crawler.py).
    백룸 모드에 쓴 동작: m/f_idle_breathe_01, m/f_idle_nervous_03, m/f_walk_neutral_01, m/f_run_neutral_01, m/f_run_fast_01, m_run_injured
 
 4. 글꼴 — Black Han Sans, Do Hyeon. SIL Open Font License 1.1. 아래 문구를 게임과 함께 보관해야 합니다.
@@ -35,14 +37,16 @@
 6. 무기고·금고·현금·쪽지·폭탄에 구워 넣은 표면 텍스처 — ambientCG (https://ambientcg.com)
    CC0 1.0. 사용한 재질: Fabric034, Metal038, Metal046A, PaintedMetal001, PaintedMetal004, Paper003, Paper005, Paper006, Wood026, Wood067, Wood095
 
-7. 도둑 모델과 동작 — Kay Lousberg (https://www.kaylousberg.com)
-   CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음.
-   - 모델: "KayKit : Adventurers Character Pack" 2.0 무료판의 Rogue_Hooded — https://kaylousberg.itch.io/kaykit-adventurers
-   - 동작 21개: "KayKit : Character Animations" 1.1 — https://kaylousberg.itch.io/kaykit-character-animations
-   키를 34cm 로 줄이고 몸 조각을 하나로 합쳤으며, 옷 색을 도둑마다 바꿀 수 있게 회색으로 고쳤습니다(Tools/make_thief.py).
+7. 도둑 모델 — "Sprite", Blender Studio, 영화 "Sprite Fright"
+   https://studio.blender.org/characters/sprite/v1/
+   CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): 출처를 밝히면 상업적 사용, 수정, 재배포 모두 자유.
+   고친 것: 게임용으로 면을 줄이고, 색과 음영을 그림으로 구웠으며, 모자와 옷의 색을 도둑마다 바꿀 수 있게 하고, 팔다리를 따로 떼어 낼 수 있게 나눴습니다(Tools/make_sprite.py).
+   서기, 걷기, 달리기, 숙여 걷기, 춤추기 동작도 이 모델에 딸린 것입니다.
+   도둑의 나머지 동작 16개: "KayKit : Character Animations" 1.1, Kay Lousberg — https://kaylousberg.itch.io/kaykit-character-animations
+   CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음. 새 뼈대에 맞게 옮겼습니다.
 
 8. 효과음
-   모두 CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음. 게임에 맞게 자르고 섞었습니다(Tools/make_sounds.py, 백룸 모드는 Tools/make_back_sounds.py, 변신 모드는 Tools/make_shift_sounds.py). 백룸 모드의 멀리서 들리는 음악과 신호음, 바탕 잡음, 변신 모드의 사이렌과 신호음, 기계의 낮은 울림은 직접 만들었습니다.
+   모두 CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음. 게임에 맞게 자르고 섞었습니다(Tools/make_sounds.py, 백룸 모드는 Tools/make_back_sounds.py). 백룸 모드의 멀리서 들리는 음악과 신호음, 바탕 잡음은 직접 만들었습니다.
    - BigSoundBank, Joseph SARDIN (https://bigsoundbank.com) 녹음 번호: 0005, 0013, 0164, 0165, 0173, 0193, 0208, 0243, 0303, 0339, 0340, 0373, 0397, 0437, 0438, 0489, 0532, 0595, 1137, 1162, 1416, 1576, 1577, 1588, 1660, 1795, 1796, 1801, 1807, 1808, 1984, 1988, 2142, 2212, 2355, 2357, 2452, 2453, 2454, 2857, 2890, 3061, 3062, 3211, 3363
    - "100 CC0 metal and wood SFX", rubberduck — https://opengameart.org/content/100-cc0-metal-and-wood-sfx
    - "80 CC0 creature SFX", rubberduck — https://opengameart.org/content/80-cc0-creature-sfx
@@ -73,7 +77,25 @@
 13. 박물관 스테이지의 공룡과 매머드 뼈 — Smithsonian Institution, Open Access (https://3d.si.edu)
    CC0 1.0. "Triceratops horridus" 와 "Mammuthus primigenius" 스캔. 자세를 바로 세우고 매머드의 뼈 색은 새로 만들었습니다. 이 게임은 스미스소니언과 관계가 없습니다.
 
-박물관 스테이지에 쓴 그 밖의 자료: 경비원 두 명은 3번의 Microsoft Rocketbox(Security_Male_01, Security_Female_01), 아래 모델과 재질은 1번의 Poly Haven, 유리 깨지는 소리는 8번에 있습니다.
+14. 저택의 벽판, 천장, 문, 커튼, 양탄자, 가구
+   게임에 맞게 면을 줄이고 조각을 나누고 색을 고쳤습니다(Tools/make_mansion_props.py, Tools/mansion_parts.py).
+   Quixel Megascans — Epic Games, Fab (https://www.fab.com). Fab Standard License 로 받아 게임 안에 넣어 배포합니다.
+   모델 파일만 따로 꺼내 다시 배포하거나 팔 수 없습니다.
+   아래는 모두 CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): 출처를 밝히면 상업적 사용, 수정, 재배포 모두 자유.
+   - "Fireplace", Mark Bai (bcfbox) — https://sketchfab.com/3d-models/e9854400c0c1410db01c8db897ef5359
+   - "Wooden Bookcases with Books", Matthew Collings (mtcollings) — https://sketchfab.com/3d-models/d0618ac16b2a4a87b9b6c7d5e6765626
+   - "Fine Persian Heriz Carpet", mfb64 — https://sketchfab.com/3d-models/e198f1099ac34274ae2c867226adde79
+   - "Fine Persian Esfahan Carpet", mfb64 — https://sketchfab.com/3d-models/6f8f98d15a60439aa813785433c3cd4c
+   - "Persian Malayer Carpet", mfb64 — https://sketchfab.com/3d-models/1120ca810d0c46289d3b7071103067ac
+   - "Persian Malayer Runner Carpet", mfb64 — https://sketchfab.com/3d-models/e93557d4dab344a9b4e19dd4579e3707
+   - "STAVROS Neoclassic Collection Wall Moldings", Stavros-manufacturing — https://sketchfab.com/3d-models/69ed6a4ea1c146d9a687c43846a60a79
+   - "Curtains", CommunicationNode (Starven38) — https://sketchfab.com/3d-models/e5b01c717dbd4244b861168eddd67375
+
+15. 집주인 인물 — "Proog", 영화 Elephants Dream (https://orange.blender.org)
+   (c) copyright 2006, Blender Foundation / Netherlands Media Art Institute / www.elephantsdream.org
+   CC BY 2.5 (https://creativecommons.org/licenses/by/2.5/). 고친 것: 게임에 맞게 면과 뼈대를 줄여 다시 만들고, 머리카락을 면으로 바꾸고, 그림을 새로 구워 합치고, 표정을 골라 옮겼습니다. 동작은 3번의 것을 옮기거나 직접 만들었습니다.
+
+박물관 스테이지에 쓴 그 밖의 자료: 경비원은 15번의 집주인과 같은 인물이고(예전 경비원 두 명은 3번의 Security_Male_01, Security_Female_01), 아래 모델과 재질은 1번의 Poly Haven, 유리 깨지는 소리는 8번에 있습니다.
    - 모델: antique_estoc, kite_shield, gothic_statue, lion_head, horse_head, bull_head, cannon_01, dutch_ship_medium, painted_wooden_bench, seadogs_compass, brass_vase_02, brass_vase_04, ceramic_vase_03, vintage_flashlight, vintage_microscope
    - 재질: herringbone_parquet, marble_01, marble_tiles, terrazzo_tiles, dark_paneled_wood, velour_velvet
    - 이름표와 안내 그림의 글자는 Noto Sans KR(Copyright 2014-2021 Adobe, http://www.adobe.com/), Noto Serif KR 로 찍은 그림이고 글꼴 파일은 넣지 않았습니다. SIL Open Font License 1.1
@@ -117,7 +139,6 @@ Black Han Sans / Do Hyeon — SIL Open Font License 1.1
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 http://scripts.sil.org/OFL
-
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
