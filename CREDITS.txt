@@ -40,7 +40,7 @@
 7. 도둑 모델 — "Sprite", Blender Studio, 영화 "Sprite Fright"
    https://studio.blender.org/characters/sprite/v1/
    CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): 출처를 밝히면 상업적 사용, 수정, 재배포 모두 자유.
-   고친 것: 게임용으로 면을 줄이고, 색과 음영을 그림으로 구웠으며, 모자와 옷의 색을 도둑마다 바꿀 수 있게 하고, 팔다리를 따로 떼어 낼 수 있게 나눴습니다(Tools/make_sprite.py).
+   고친 것: 게임용으로 면을 줄이고, 색과 음영을 그림으로 구웠으며, 모자와 옷의 색을 도둑마다 바꿀 수 있게 하고, 팔다리를 따로 떼어 낼 수 있게 나눴습니다(Tools/make_sprite.py). 혼자 기는 손은 원본의 손가락 뼈를 되살려 따로 만들었습니다(Tools/make_hand.py).
    서기, 걷기, 달리기, 숙여 걷기, 춤추기 동작도 이 모델에 딸린 것입니다.
    도둑의 나머지 동작 16개: "KayKit : Character Animations" 1.1, Kay Lousberg — https://kaylousberg.itch.io/kaykit-character-animations
    CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음. 새 뼈대에 맞게 옮겼습니다.
@@ -59,6 +59,7 @@
 9. 게임 엔진 — Unreal Engine (https://www.unrealengine.com) Epic Games 의 Unreal Engine EULA 를 따릅니다.
    도움강도단 uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
    Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+   도둑이 뛰어오르고 떨어지고 내려앉는 동작은 엔진에 든 Epic Games 의 마네킹(Manny) 동작을 옮긴 것입니다.
 
 10. 백룸 모드의 웅크리기·쓰러짐·일어나기·던지기·집기·깨우기·번호 누르기·좀비 동작 — Quaternius (https://quaternius.com)
    CC0 1.0: 상업적 사용, 수정, 재배포 모두 자유. 출처 표시 의무 없음.
