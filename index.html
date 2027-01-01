@@ -38,6 +38,7 @@ figure{margin:0}figcaption{padding-top:12px;font-size:16px}figcaption b{display:
 .wide{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:28px}
 .wide>figure:first-child{grid-row:span 2}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:40px}
+.trio{grid-template-columns:repeat(3,minmax(0,1fr))}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px}
 .clip{clip-path:polygon(.4% 0,100% 1%,99.4% 100%,0 99%)}
 .museum{background:#e3d9c6}
@@ -52,7 +53,7 @@ li{counter-increment:n}li::before{content:counter(n);display:block;font:400 84px
 .room ul{margin:24px 0 0;padding:0;list-style:none}.room li{border-top:2px solid var(--brown);padding:14px 0}.room li::before{content:none}
 footer{background:var(--brown);color:var(--paper);padding-block:48px 56px;font-size:15px}
 dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin:0 0 28px}dt{font:400 20px "Do Hyeon",sans-serif;color:var(--tape)}dd{margin:0}code{font-size:13px;word-break:break-all}
-@media(max-width:820px){.wide,.pair,.three,ol,.room,dl{grid-template-columns:minmax(0,1fr)}header{background-position:51% 100%}.hero{padding-bottom:min(34svh,262px)}header::before{background:#141b2399}li::before{font-size:64px}h1{font-size:clamp(52px,17vw,110px)}}
+@media(max-width:820px){.wide,.pair,.trio,.three,ol,.room,dl{grid-template-columns:minmax(0,1fr)}header{background-position:51% 100%}.hero{padding-bottom:min(34svh,262px)}header::before{background:#141b2399}li::before{font-size:64px}h1{font-size:clamp(52px,17vw,110px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -64,7 +65,7 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;marg
     <p>작게 숨어들어, 조용히, 전부 가져오세요.</p>
     <div class="card">
       <a class="get" id="get" href="#install">게임 내려받기</a>
-      <p>Windows 10·11 (64비트) · 무료 · 압축 파일 약 1.9GB</p>
+      <p>Windows 10·11 (64비트) · 무료 · 압축 파일 약 2GB</p>
     </div>
   </div>
 </header>
@@ -78,8 +79,9 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;marg
     <figure><img class="clip" src="img/nap.jpg" width="1280" height="720" loading="lazy" alt="피아노 밑에서 올려다본 거실. 집주인이 안락의자에 앉아 졸고 있다"><figcaption><b>집주인의 하루</b>낮잠, 목욕, 요리, 책 읽기를 날마다 다른 순서로 합니다. 코 고는 소리가 멎으면 꼼짝하지 마세요.</figcaption></figure>
     <figure><img class="clip" src="img/knob.jpg" width="1280" height="720" loading="lazy" alt="높은 현관문 앞에 모인 도둑들. 한 명이 친구의 머리 위에 올라서 있다"><figcaption><b>오르고, 붙잡고, 매달리고</b>왼쪽 클릭은 왼손, 오른쪽 클릭은 오른손입니다. 번갈아 짚으며 벽을 오르고, 문은 손잡이에 매달려 엽니다. 너무 높은 데서 떨어지면 다리가 터집니다.</figcaption></figure>
   </div>
-  <div class="pair">
+  <div class="pair trio">
     <figure><img class="clip" src="img/paper.jpg" width="1280" height="720" loading="lazy" alt="초록 두 손이 펼친 양피지에 오늘의 주문 세 가지가 적혀 있다"><figcaption><b>날마다 다른 주문</b>Tab을 누르면 양피지에 오늘의 주문이 보입니다. 나만 아는 비밀 주문도 하나씩 받습니다. 날이 이어질수록 어려워집니다. 조작은 첫 화면의 튜토리얼에서 익힐 수 있습니다.</figcaption></figure>
+    <figure><img class="clip" src="img/village.jpg" width="1280" height="720" loading="lazy" alt="땅굴 마을의 커다란 음반 위에 올라탄 도둑 네 명. 둘레에 알전구가 걸려 있다"><figcaption><b>땅굴 마을에서 모이기</b>하루는 땅굴 마을에서 시작합니다. 시소로 친구를 날리고, 도는 음반에서 버티고, 축구와 볼링을 하다가 자명종을 울리면 함께 집으로 나갑니다. 마을에서는 다치지 않습니다.</figcaption></figure>
     <figure><img class="clip" src="img/den.jpg" width="1280" height="720" loading="lazy" alt="모닥불과 가구, 상점이 있는 나무 본진 안에서 모자와 장난감으로 꾸민 도둑들이 놀고 있다"><figcaption><b>함께 키우는 본진</b>훔친 돈으로 도구와 장식, 입을 것, 장난감을 삽니다. 친구를 대포에 넣어 쏘거나 등에 로켓을 달아 줄 수도 있습니다.</figcaption></figure>
   </div>
   <p class="blood">저택과 박물관에는 피가 튀고 팔다리가 떨어지는 장면이 있습니다. 설정의 "유혈"에서 약하게 하거나 끌 수 있습니다.</p>
@@ -113,7 +115,7 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;marg
 <section id="install" class="steps"><div class="in">
   <h2>설치할 것 없이 세 단계</h2>
   <ol>
-    <li><h3>내려받기</h3><p>DoumGang.zip 한 개입니다. 약 1.9GB라 몇 분 걸릴 수 있습니다.</p></li>
+    <li><h3>내려받기</h3><p>DoumGang.zip 한 개입니다. 약 2GB라 몇 분 걸릴 수 있습니다.</p></li>
     <li><h3>압축 풀기</h3><p>파일을 오른쪽 클릭하고 "압축 풀기"를 고릅니다. 압축 파일 안에서 바로 켜면 실행되지 않습니다.</p></li>
     <li><h3>DoumGang.exe 켜기</h3><p>처음 한 번은 1분쯤 걸릴 수 있습니다. 아무것도 뜨지 않아도 잠시 기다려 주세요.</p></li>
   </ol>
@@ -147,8 +149,8 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;marg
 <footer><div class="in">
   <dl>
     <div><dt>필요한 것</dt><dd>Windows 10 또는 11 (64비트), DirectX 12와 셰이더 모델 6.6을 쓸 수 있는 그래픽 카드(그래픽 메모리 4GB 이상 권장), 메모리 8GB 이상(16GB 권장), 빈 공간 5GB</dd></div>
-    <div><dt>버전</dt><dd>1.9 (2026년 12월 31일). 함께 하려면 모두 같은 버전이어야 합니다.</dd></div>
-    <div><dt>받은 파일 확인 (SHA-256)</dt><dd><code id="sum">d7c425c161dea5db3334506c2cb369c8d22200a59b156d05d17b2a6195118593</code></dd></div>
+    <div><dt>버전</dt><dd>1.9.1 (2027년 1월 1일). 함께 하려면 모두 같은 버전이어야 합니다.</dd></div>
+    <div><dt>받은 파일 확인 (SHA-256)</dt><dd><code id="sum">761fe7adcff96acee851e861c2cd2869236faef323e192ff5f64014a20ca5881</code></dd></div>
   </dl>
   <p>모델, 소리, 글꼴의 출처와 사용 조건은 <a href="CREDITS.txt">CREDITS.txt</a>와 <a href="NOTICES.txt">NOTICES.txt</a>에 있습니다. Unreal Engine으로 만들었습니다.</p>
 </div></footer>
